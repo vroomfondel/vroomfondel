@@ -43,7 +43,7 @@
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -214,20 +214,20 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 29.2mb of code in 11537 edited files across 3504 commits</small>
+                <small>estimation from 29.2mb of code in 11563 edited files across 3512 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="339.79672355975987" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="339.79672355975987" y="0" width="92.52661381084049" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="432.32333737060037" y="0" width="13.832163831362024" height="8" fill="#a52a22"/>
-                    <rect mask="url(#languages-bar)" x="446.1555012019624" y="0" width="5.389203746322731" height="8" fill="#384d54"/>
-                    <rect mask="url(#languages-bar)" x="451.54470494828513" y="0" width="4.198960613227082" height="8" fill="#427819"/>
-                    <rect mask="url(#languages-bar)" x="455.7436655615122" y="0" width="3.896267023096396" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="459.63993258460863" y="0" width="0.29039919900339395" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="459.930331783612" y="0" width="0.06966821638798762" height="8" fill="#000080"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="339.9636666136981" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="339.9636666136981" y="0" width="92.39810919817445" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="432.3617758118726" y="0" width="13.812953176370192" height="8" fill="#a52a22"/>
+                    <rect mask="url(#languages-bar)" x="446.17472898824275" y="0" width="5.3817190074840715" height="8" fill="#384d54"/>
+                    <rect mask="url(#languages-bar)" x="451.55644799572684" y="0" width="4.193128931022588" height="8" fill="#427819"/>
+                    <rect mask="url(#languages-bar)" x="455.74957692674946" y="0" width="3.8908557336951635" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="459.6404326604446" y="0" width="0.2899958811357073" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="459.93042854158034" y="0" width="0.06957145841973024" height="8" fill="#000080"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -282,7 +282,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 20 Dec 2026, 17:25:24 (timezone Europe/Berlin) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 20 Dec 2026, 21:50:56 (timezone Europe/Berlin) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
